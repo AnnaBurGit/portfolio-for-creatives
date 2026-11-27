@@ -212,7 +212,8 @@
 html {
   box-sizing: border-box; /* Makes sure padding and borders don't add extra width to elements */
   scroll-behavior: smooth; /* Adds smooth scrolling between sections */
-  cursor: default, auto !important; /* Custom cursor (change the URL below to use your own) */
+  cursor:
+    default, auto !important; /* Custom cursor (change the URL below to use your own) */
 
   /* TODO: Replace the URL above to add a custom cursor. 
      If you want to use the default browser cursor, just delete this line. */
@@ -531,7 +532,7 @@ sup {
 
 /* Main hero headline — usually sits in the intro section */
 .hero-headline {
-  color: var(--color-accent-primary); /* Uses your brand's dominant color */
+  color: white;
   max-width: 40ch; /* Optimal line length for readability (~40 characters) */
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
   margin-inline: auto; /* Horizontally centers the text in its container */
@@ -733,12 +734,12 @@ a.nav-link-primary:hover {
   display: flex;
   flex-direction: column;
   flex: 1;
-  gap: 3rem;
+
   align-items: center;
   justify-content: center;
   padding: var(--padding-small);
   text-align: center; /* Keeps text centered */
-  background-image: url("../assets/branding-images/anna-b-forest.svg");
+  background-image: url("../assets/project-1/anna-b-index.jpg");
   background-repeat: no-repeat;
   background-position: center top;
   background-size: 100% auto;
@@ -924,7 +925,9 @@ a.nav-link-primary:hover {
   background-color: var(
     --color-overlay-primary
   ); /* Background color of the overlay */
-  transition: opacity var(--duration-normal), visibility var(--duration-normal);
+  transition:
+    opacity var(--duration-normal),
+    visibility var(--duration-normal);
 }
 
 /* Hover effect on work page grid items */
@@ -1511,7 +1514,7 @@ to keep your styles reusable and consistent.
   }
 
   .hero {
-    min-height: 70vh;
+    min-height: 100vh;
   }
 
   .hero-headline-wrapper {

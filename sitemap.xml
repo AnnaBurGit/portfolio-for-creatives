@@ -1,9 +1,70 @@
-<?xml version="1.0" encoding="utf-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://annaburtseva.com/</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/work.html</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/about.html</loc>
+       <lastmod>2026-12-10T23:38:33+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/a-dream.html</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/the-burn.html</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/slavic-folk-festival.html</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/the-sea.html</loc>
+       <lastmod>2026-12-10T23:38:33+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/dostoevsky.html</loc>
+       <lastmod>2026-12-10T23:38:33+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/the-cold-place.html</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/everyday-magic.html</loc>
+       <lastmod>2026-12-10T23:38:33+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/creation-of-earth.html</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://annaburtseva.com/creative-mornings</loc>
+       <lastmod>2026-12-10T23:38:32+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+</urlset>
+
 
 
 <!-- 
@@ -49,32 +110,3 @@ For comprehensive SEO resources tailored for designers, including sitemap best p
 🔄 Remember: This is a REPLACE workflow, not an EDIT workflow!
 -->
 
-
-<url>
-  <loc>https://portfolio-2022.netlify.app/</loc>
-  <lastmod>2021-11-18T08:55:17+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://portfolio-2022.netlify.app/index.html</loc>
-  <lastmod>2021-11-18T08:55:17+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://portfolio-2022.netlify.app/about.html</loc>
-  <lastmod>2021-11-18T08:55:17+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://portfolio-2022.netlify.app/project-1.html</loc>
-  <lastmod>2021-11-18T08:55:17+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://portfolio-2022.netlify.app/project-2.html</loc>
-  <lastmod>2021-11-18T08:55:17+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-
-
-</urlset>

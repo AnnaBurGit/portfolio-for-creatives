@@ -33,7 +33,7 @@
 /* Remember, the more fonts you load, the longer it can take for your page to load. */
 
 /* Eczar Font (for headers or special text) */
-@import url("https://fonts.googleapis.com/css2?family=Eczar:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Ruslan+Display&display=swap");
 
 /* Rubik Font (clean and modern for body text) */
 @import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;900&display=swap");
@@ -106,8 +106,8 @@
 :root {
   /* Typography */
   --font-family-body: "Inter", sans-serif;
-  --font-family-heading: "Eczar", serif;
-  --font-family-project-title: "Eczar", serif;
+  --font-family-heading: "Ruslan Display", sans-serif;
+  --font-family-project-title: "Ruslan Display", sans-serif;
   /* Core Colours */
   --color-text-primary: #222;
   --color-text-secondary: #333;
@@ -1462,7 +1462,7 @@ a.nav-link-primary:hover {
   bottom: 50px;
   left: 60px;
   width: calc(100% - 120px);
-  max-width: 600px;
+  max-width: 650px;
   pointer-events: auto;
 }
 
@@ -1503,7 +1503,7 @@ a.nav-link-primary:hover {
 
 .nature-section h1 {
   color: #ffffff;
-  font-size: clamp(60px, 8vw, 100px);
+  font-size: 5rem;
   font-weight: 400;
   margin-bottom: 15px;
 }

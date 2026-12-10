@@ -536,7 +536,6 @@ sup {
   color: white;
   max-width: 40ch; /* Optimal line length for readability (~40 characters) */
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
-  margin-inline: auto; /* Horizontally centers the text in its container */
   font-size: 1.5rem;
 }
 
@@ -761,6 +760,11 @@ a.nav-link-primary:hover {
   background-size: cover;
 }
 
+.hero-text-container {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+}
 .hero-icon {
   font-size: 4rem;
 }
@@ -1120,12 +1124,16 @@ a.nav-link-primary:hover {
 .footer-works-list {
   margin-bottom: 2rem;
 }
+
 .footer-socials-list {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 2rem;
   margin-bottom: 2rem;
-  padding-right: 20rem;
+  padding: 0;
   font-size: 30px;
+  list-style: none;
 }
 
 /* -------------------------------------------------------------------------- */

@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <title>
@@ -35,7 +35,7 @@
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
 
-  <body class="error-page">
+  <!-- <body class="error-page">
     <section class="hero">
       <header class="hero-header">
         <ul class="nav-branding">
@@ -127,5 +127,116 @@
         </script>
       </li>
     </ul>
+  </body> -->
+
+  <div class="slideshow">
+    <img
+      src="assets/404/anna-b-404-11.jpg"
+      class="slide active"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-2.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-3.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-4.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-5.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-6.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-7.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-8.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-9.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-10.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-1.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-12.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+    <img
+      src="assets/404/anna-b-404-13.jpg"
+      class="slide"
+      alt="my nature photo"
+    />
+  </div>
+  <body>
+    <section class="nature-section">
+      <div class="nature-text">
+        <h1>404</h1>
+        <h1>Looks like technology has failed us.</h1>
+        <h2>Maybe the universe is telling you to go outside.</h2>
+        <h3>
+          Here are a few places I've been! Let me know if you recognize any.
+        </h3>
+      </div>
+
+      <div class="nature-exit">
+        <p>But if you're busy, the way back is right here.</p>
+        <a class="nature-logo" href="work.html">
+          <img
+            src="assets/branding-images/anna-b-logo-test.svg"
+            alt="Back to homepage"
+          />
+        </a>
+      </div>
+    </section>
+
+    <script>
+      const slides = document.querySelectorAll(".slide");
+
+      let currentSlide = 0;
+
+      function changeSlide() {
+        slides[currentSlide].classList.remove("active");
+
+        currentSlide = (currentSlide + 1) % slides.length;
+
+        slides[currentSlide].classList.add("active");
+      }
+
+      // Wait 5 seconds before starting the slideshow
+      if (slides.length > 1) {
+        setTimeout(() => {
+          setInterval(changeSlide, 4000);
+        }, 4500);
+      }
+    </script>
   </body>
 </html>

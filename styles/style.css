@@ -697,15 +697,19 @@ a.nav-link-primary:hover {
   flex-direction: column;
 }
 .hero-header {
+  width: 100%;
   min-height: 6rem; /* Space reserved for logo + nav */
   background: var(--header-bgcolor);
-  position: relative;
-  z-index: 100;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .nav-branding {
+  width: 100%;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   justify-content: space-between;
   padding: var(--padding-small);
   align-items: center;
@@ -722,7 +726,7 @@ a.nav-link-primary:hover {
 
 .nav-branding-logo {
   width: 10rem;
-  margin-left: 1rem;
+  margin-bottom: 1rem;
 
   /* TODO: Adjust the width of the logo on mobile devices here */
 }
@@ -734,10 +738,14 @@ a.nav-link-primary:hover {
   filter: brightness(0) invert(1);
 }
 .nav-group {
+  padding: var(--padding-small);
+}
+
+.nav-subgroup {
   display: flex;
   flex-direction: row;
-  align-items: center;
 }
+
 .logo {
   fill: var(--color-accent-primary);
   transition: fill 0.1s ease-in-out;
@@ -745,10 +753,10 @@ a.nav-link-primary:hover {
 
 .hero-headline-wrapper {
   width: 100%;
+  min-height: 60vh;
   display: flex;
   flex-direction: column;
   flex: 1;
-
   align-items: center;
   justify-content: center;
   padding: var(--padding-small);
@@ -756,7 +764,7 @@ a.nav-link-primary:hover {
   text-align: left; /* Keeps text centered */
   background-image: url("../assets/project-1/anna-b-index.jpg");
   background-repeat: no-repeat;
-  background-position: left center;
+  background-position: center center;
   background-size: cover;
 }
 
@@ -1124,7 +1132,13 @@ a.nav-link-primary:hover {
 .footer-works-list {
   margin-bottom: 2rem;
 }
-
+.footer-socials-list {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  padding-right: 20rem;
+  font-size: 30px;
+}
 .footer-socials-list {
   display: flex;
   justify-content: flex-start;
@@ -1722,13 +1736,23 @@ to keep your styles reusable and consistent.
     gap: var(--gap-ultra);
   }
 
-  .nav-branding {
+  .hero-header {
     flex-direction: row;
+  }
+
+  .nav-branding {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: var(--padding-small);
+    align-items: center;
   }
 
   .nav-branding-logo {
     width: 10rem;
-    margin-left: 2rem;
+
     /* TODO: Adjust the width of the logo on large devices here. */
   }
 
@@ -1745,6 +1769,11 @@ to keep your styles reusable and consistent.
     padding-bottom: var(--padding-jumbo);
     padding-left: var(--padding-ultra);
     padding-right: var(--padding-ultra);
+    min-height: 100vh;
+    background-image: url("../assets/project-1/anna-b-index.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
   }
   .error-headline-wrapper {
     padding-top: var(--padding-small);
